@@ -1,3 +1,6 @@
+### Version: 1.0.3 ( December 10, 2026 ) ###
+* **Compatibility:** Tested with WordPress 7.2. No WordPress function or hook that 7.2 marks as deprecated is in use.
+
 ### Version: 1.0.2 ( November 19, 2026 ) ###
 * **New:** About Us page at the end of the AttributeHub menu: what this plugin does, where to get help, and the other CodeSolz plugins. Its icons ship with the plugin, so the page loads nothing from outside your site.
 
